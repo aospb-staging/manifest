@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="aospb-staging"
+          fetch="https://github.com/aospb-staging"
+          revision="refs/heads/17.0" />
+
+  <project path="bootable/recovery" name="bootable_recovery" remote="aospb-staging" />
+  <project path="build/make" name="build_make" remote="aospb-staging" groups="pdk,sysui-studio">
+    <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
+    <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
+    <linkfile src="core" dest="build/core" />
+    <linkfile src="envsetup.sh" dest="build/envsetup.sh" />
+    <linkfile src="target" dest="build/target" />
+    <linkfile src="tools" dest="build/tools" />
+  </project>
+  <project path="build/soong" name="build_soong" remote="aospb-staging" groups="pdk,tradefed,sysui-studio" />
+  <project path="vendor/aosp" name="vendor_aosp" remote="aospb-staging" />
+  <project path="packages/apps/Settings" name="packages_apps_settings" remote="aospb-staging" />
+  <project path="packages/apps/SetupWizard" name="packages_apps_SetupWizard" remote="aospb-staging" />
+</manifest>
